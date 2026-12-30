@@ -983,30 +983,43 @@
 
         <div id="donate-feature" class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 items-stretch max-w-4xl mx-auto">
 
-          <!-- Featured show: Barely Breathing, Oct 16 -->
-          <div id="donate-feature-show" data-feature-until="2026-10-16"
+          <!-- Featured show: Spare Parts, Feb 6 (benefits the Festival Fund) -->
+          <div id="donate-feature-show" data-feature-until="2027-02-06"
                class="flex flex-col items-center text-center rounded-2xl bg-black/30 ring-1 ring-white/20 p-6 sm:p-7 shadow-2xl">
             <p class="text-xs font-bold tracking-[0.25em] uppercase text-white/70 mb-5">Come to the show</p>
             <img
-              src="flyer-barely-breathing-oct16.jpg"
-              alt="Die Laughing Presents: Barely Breathing - October 16, 2026 at Rivet, Pottstown PA"
-              width="1024" height="1280"
-              class="w-full max-w-[17rem] mx-auto h-auto rounded-xl shadow-2xl cursor-pointer hover:scale-105 transition ring-2 ring-white/20"
+              src="info-card-spare-parts-feb6.jpg"
+              alt="Die Laughing Presents: Spare Parts, Saturday, February 6, 2027 at Rivet: Canteen &amp; Assembly, Pottstown. 100% of ticket sales and donations benefit the Die Laughing Downtown Pottstown Comedy Festival Fund, with a 3:1 match: $100 donated turns into $400, a $25 ticket turns into $100. EIN 39-4792283."
+              width="1025" height="1280"
+              class="w-full max-w-md md:max-w-none mx-auto h-auto rounded-xl shadow-2xl cursor-pointer hover:scale-105 transition ring-2 ring-white/20"
               loading="lazy" decoding="async"
-              onclick="openModal(this.src, 'Barely Breathing - October 16, 2026')">
-            <a href="https://www.eventbrite.com/e/1992928757562?aff=oddtdtcreator"
+              onclick="openModal(this.src, 'Spare Parts - February 6, 2027')">
+            <div class="my-auto pt-7">
+              <p class="text-xl font-bold text-white">Ryan Shaner headlining</p>
+              <p class="mt-2 text-base text-white/90 leading-relaxed">Featuring Zach Alasha &amp; Jesse Marchese<br>Hosted by Erin Baeder</p>
+            </div>
+            <a href="https://diespareparts.eventbrite.com/"
                target="_blank" rel="noopener noreferrer"
-               class="tap mt-auto pt-6 w-full sm:w-auto inline-block bg-gray-900 text-white px-8 py-4 rounded-full font-bold text-base sm:text-lg hover:bg-black transition focus-ring shadow-2xl btn-glow">
-              Get Tickets &bull; Oct 16th
+               class="tap mt-7 w-full sm:w-auto inline-block bg-gray-900 text-white px-8 py-4 rounded-full font-bold text-base sm:text-lg hover:bg-black transition focus-ring shadow-2xl btn-glow">
+              Get Tickets &bull; Feb 6th
             </a>
-            <p class="text-sm text-white/80 italic mt-4">$25 &bull; Rivet, Pottstown PA &bull; 18+</p>
+            <p class="text-sm text-white/80 italic mt-4">$25 &bull; Doors 7:30, show 8 PM &bull; 18+</p>
           </div>
 
           <!-- Donate -->
           <div class="flex flex-col items-center justify-center text-center rounded-2xl bg-black/30 ring-1 ring-white/20 p-6 sm:p-7 shadow-2xl">
             <p class="text-xs font-bold tracking-[0.25em] uppercase text-white/70 mb-5">Can't make it?</p>
-            <p class="text-base sm:text-lg text-white/90 leading-relaxed mb-8 max-w-xs">
-              Give any amount with PayPal, Venmo, or a card.
+            <p class="text-base sm:text-lg text-white/90 leading-relaxed mb-6 max-w-xs">
+              Help us launch a free comedy festival in downtown Pottstown. Every $1 you give to the Festival Fund is matched with $3 more.
+            </p>
+            <a href="https://www.paypal.com/donate?campaign_id=EJHXR6LKRVHUQ"
+               target="_blank" rel="noopener noreferrer"
+               class="tap inline-flex w-full sm:w-auto items-center justify-center gap-3 bg-white text-purple-600 px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition focus-ring shadow-2xl btn-glow">
+              <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              <span>Give to the Festival Fund</span>
+            </a>
+            <p id="paypal-general-intro" class="text-sm text-white/80 leading-relaxed mt-8 mb-4 max-w-xs">
+              Or support our general mission right here with PayPal, Venmo, or a card.
             </p>
             <div id="paypal-donate-panel" style="color-scheme: light" class="w-full max-w-sm rounded-xl bg-white p-5 sm:p-6 text-gray-900 shadow-2xl">
               <p class="font-bold">Donate to Die Laughing, Inc.</p>
@@ -1020,24 +1033,14 @@
               <p class="text-sm text-gray-600 mt-1">USD</p>
               <p id="paypal-amount-error" role="alert" class="hidden mt-2 text-sm font-semibold text-red-600">Please enter an amount of at least $1.</p>
               <div id="paypal-buttons" class="mt-5"></div>
-              <p id="paypal-error" role="alert" class="hidden mt-3 text-sm font-semibold text-red-600">Something went wrong. Check your email for a PayPal receipt before trying again, or use the PayPal link below.</p>
+              <p id="paypal-error" role="alert" class="hidden mt-3 text-sm font-semibold text-red-600">Something went wrong. Check your email for a PayPal receipt before trying again.</p>
             </div>
             <p id="paypal-thanks" role="status" class="hidden rounded-xl bg-white/15 ring-1 ring-white/30 px-4 py-3 text-sm sm:text-base font-semibold text-white max-w-xs">
               Thank you! Your gift goes straight to Die Laughing&rsquo;s mission. A receipt is on its way to your inbox.
             </p>
-            <a id="paypal-donate-btn" href="https://www.paypal.com/donate/?hosted_button_id=2TRBJAPTUB4AW"
-               target="_blank" rel="noopener noreferrer"
-               class="tap hidden w-full sm:w-auto items-center justify-center gap-3 bg-white text-purple-600 px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition focus-ring shadow-2xl btn-glow">
-              <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-              <span>Make a Donation</span>
-            </a>
             <p class="text-sm text-white/80 italic mt-4 max-w-xs">
               Secure checkout by PayPal &bull; 100% tax-deductible &bull; Instant receipt via email
             </p>
-            <a href="https://www.paypal.com/donate/?hosted_button_id=2TRBJAPTUB4AW" target="_blank" rel="noopener noreferrer"
-               class="mt-2 text-xs text-white/60 underline underline-offset-4 hover:text-white transition">
-              Prefer a new tab? Open PayPal directly
-            </a>
             <a href="https://www.dafdirect.org/DAFDirect/daflink?_dafdirect_settings=Mzk0NzkyMjgzXzIxMTFfYWFhN2ZhNzYtYmY5My00Y2QyLTlkYzUtMTA2YmM0ZjU5OGEw&amp;designatedText=&amp;amountValue=" target="_blank" rel="noopener noreferrer"
                class="mt-4 w-full sm:w-auto inline-block rounded-full ring-1 ring-white/50 px-6 py-3 text-sm font-bold text-white hover:bg-white/10 transition focus-ring">
               Give from a Donor-Advised Fund
@@ -1098,7 +1101,7 @@
       <div class="flex justify-center">
         <div class="text-center">
           <img
-            src="flyer-hysterical-christmas-dec19.jpg?v=2"
+            src="flyer-hysterical-christmas-dec19.jpg?v=3"
             alt="Die Laughing Presents: A Hysterical Christmas - December 19, 2026 at Hotel Fiesole, Skippack PA"
             width="1080" height="1080"
             class="w-full max-w-md mx-auto h-auto rounded-2xl shadow-2xl cursor-pointer hover:scale-105 transition ring-2 ring-white/10"
@@ -1867,9 +1870,10 @@
     })();
   </script>
 
-  <!-- PayPal: donor picks an amount, then pays by PayPal, Venmo or a card form
+  <!-- PayPal general gifts (the Festival Fund campaign is a link; PayPal has no
+       embed for campaigns). Donor picks an amount, then pays by PayPal, Venmo or a card form
        that opens inside the donate box. If the SDK fails to load or render,
-       show a plain link to PayPal instead. -->
+       hide the panel; the Festival Fund button above it still works. -->
   <script>
     (function () {
       var CLIENT_ID = 'BAA0PijY8CuSEIYaoBG5gaxI4esaAkTtRiG0FeukOZQit_46Q_v8Wc6k7-hFPFsb5K9IJOSeYqey1CeJpQ';
@@ -1878,7 +1882,7 @@
       var amountError = document.getElementById('paypal-amount-error');
       var payError = document.getElementById('paypal-error');
       var thanks = document.getElementById('paypal-thanks');
-      var btn = document.getElementById('paypal-donate-btn');
+      var intro = document.getElementById('paypal-general-intro');
       if (!panel) return;
 
       var buttons = null;
@@ -1886,10 +1890,7 @@
 
       function showFallback() {
         panel.classList.add('hidden');
-        if (btn) {
-          btn.classList.remove('hidden');
-          btn.classList.add('inline-flex');
-        }
+        if (intro) intro.classList.add('hidden');
       }
 
       function getAmount() {
